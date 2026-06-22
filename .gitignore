@@ -1,0 +1,7 @@
+credentials.json
+token.pickle
+*.pickle
+generated/
+__pycache__/
+.DS_Store
+*.pyc
